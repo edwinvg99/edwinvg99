@@ -46,10 +46,6 @@
   <img src="https://img.shields.io/badge/WhisperX-0e4429?style=flat-square" alt="WhisperX">
 </p>
 
-<picture>
-  <img src="https://raw.githubusercontent.com/edwinvg99/edwinvg99/output/github-snake-dark.svg" width="100%" alt="Serpiente recorriendo mi gráfico de contribuciones">
-</picture>
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 <p align="center"><sub>Ingeniero en Software · Tecnológico de Antioquia (2026) · Tecnólogo en Sistemas (2024) · Scrum Foundation · Medellín, Colombia</sub></p>
